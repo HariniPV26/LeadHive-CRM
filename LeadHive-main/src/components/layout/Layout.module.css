@@ -20,7 +20,7 @@
 .leftSection {
     display: flex;
     align-items: center;
-    gap: 3rem;
+    gap: 1.5rem;
 }
 
 .logo {
@@ -87,7 +87,8 @@
 .rightSection {
     display: flex;
     align-items: center;
-    gap: 2rem;
+    gap: 1.5rem;
+    flex-shrink: 0;
 }
 
 .searchBar {
@@ -96,7 +97,8 @@
     background-color: #f1f5f9;
     padding: 0.4rem 0.75rem;
     border-radius: var(--radius-md);
-    width: 320px;
+    width: 100%;
+    max-width: 280px;
     gap: 0.5rem;
 }
 
